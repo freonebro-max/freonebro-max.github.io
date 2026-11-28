@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Управление ценами — СЕРВИС</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="admin-header">
+    <a class="brand" href="../" aria-label="Открыть сайт">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3a11 11 0 1 0 11 11M14 8a6 6 0 1 0 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <span>СЕРВИС <i>•</i> РЕМОНТ ТЕХНИКИ</span>
+    </a>
+    <a class="site-link" href="../" target="_blank" rel="noopener noreferrer">Открыть сайт <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="admin-shell">
+    <section class="admin-heading">
+      <div>
+        <p class="eyebrow">Панель управления</p>
+        <h1>Цены и контакты.</h1>
+        <p>Изменения сразу применяются к сайту в этом браузере.</p>
+      </div>
+      <div class="heading-actions">
+        <button class="button button-secondary" type="button" id="reset-content">Сбросить</button>
+        <button class="button button-primary" type="submit" form="content-form">Сохранить</button>
+      </div>
+    </section>
+
+    <div class="storage-note">
+      <span class="status-dot" aria-hidden="true"></span>
+      <p><strong>Локальный режим.</strong> Для публикации изменений для всех посетителей сохраните данные, скачайте <code>content.json</code>, замените им файл в папке сайта и повторите деплой.</p>
+    </div>
+
+    <form id="content-form">
+      <section class="admin-section">
+        <div class="section-title">
+          <div><span>01</span><h2>Контакты</h2></div>
+          <p>Используются в кнопках связи и подвале сайта.</p>
+        </div>
+        <div class="contact-grid">
+          <label class="field">
+            <span>Telegram</span>
+            <div class="input-prefix"><i>@</i><input name="telegram" type="text" autocomplete="off" required placeholder="username"></div>
+          </label>
+          <label class="field">
+            <span>WhatsApp</span>
+            <div class="input-prefix"><i>+</i><input name="whatsapp" type="tel" autocomplete="off" required inputmode="tel" placeholder="79991234567"></div>
+          </label>
+          <label class="field">
+            <span>Телефон</span>
+            <input name="phone" type="tel" autocomplete="off" required placeholder="+7 (999) 123-45-67">
+          </label>
+          <label class="field">
+            <span>Часы работы</span>
+            <input name="hours" type="text" required placeholder="Ежедневно, 09:00–21:00">
+          </label>
+          <label class="field field-wide">
+            <span>Адрес</span>
+            <input name="address" type="text" required placeholder="Ваш город, ул. Центральная, 1">
+          </label>
+        </div>
+      </section>
+
+      <section class="admin-section">
+        <div class="section-title">
+          <div><span>02</span><h2>Услуги и цены</h2></div>
+          <p>Цена в рублях указывается со значением «от».</p>
+        </div>
+        <div class="device-tabs" role="tablist" aria-label="Тип устройства">
+          <button class="device-tab is-active" type="button" role="tab" data-admin-device="smartphones" aria-selected="true">Смартфоны</button>
+          <button class="device-tab" type="button" role="tab" data-admin-device="laptops" aria-selected="false">Ноутбуки</button>
+          <button class="device-tab" type="button" role="tab" data-admin-device="tablets" aria-selected="false">Планшеты</button>
+        </div>
+        <div class="services-editor" id="services-editor"></div>
+      </section>
+    </form>
+
+    <section class="publish-section">
+      <div>
+        <p class="eyebrow">Публикация</p>
+        <h2>Обновить данные сайта</h2>
+        <p>Скачайте файл с текущими значениями из формы или загрузите ранее сохранённую конфигурацию.</p>
+      </div>
+      <div class="publish-actions">
+        <button class="button button-primary" type="button" id="export-content">Скачать content.json</button>
+        <label class="button button-secondary import-button">Импортировать JSON<input id="import-content" type="file" accept="application/json,.json"></label>
+      </div>
+    </section>
+  </main>
+
+  <footer class="admin-footer">СЕРВИС <span>•</span> РЕМОНТ ТЕХНИКИ <a href="../">Вернуться на сайт</a></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="admin.js"></script>
+</body>
+</html>
