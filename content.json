@@ -1,0 +1,35 @@
+{
+  "contacts": {
+    "telegram": "example_service",
+    "whatsapp": "79991234567",
+    "phone": "+7 (999) 123-45-67",
+    "hours": "Ежедневно, 09:00–21:00",
+    "address": "Ваш город, ул. Центральная, 1"
+  },
+  "devices": {
+    "smartphones": {
+      "label": "Смартфоны",
+      "services": [
+        { "id": "screen", "name": "Замена экрана", "price": 4990, "duration": "60 минут" },
+        { "id": "battery", "name": "Замена аккумулятора", "price": 2490, "duration": "45 минут" },
+        { "id": "cleaning", "name": "Чистка и профилактика", "price": 990, "duration": "30 минут" }
+      ]
+    },
+    "laptops": {
+      "label": "Ноутбуки",
+      "services": [
+        { "id": "screen", "name": "Замена экрана", "price": 8990, "duration": "120 минут" },
+        { "id": "battery", "name": "Замена аккумулятора", "price": 3990, "duration": "60 минут" },
+        { "id": "cleaning", "name": "Чистка и замена термопасты", "price": 1990, "duration": "45 минут" }
+      ]
+    },
+    "tablets": {
+      "label": "Планшеты",
+      "services": [
+        { "id": "screen", "name": "Замена экрана", "price": 5990, "duration": "90 минут" },
+        { "id": "battery", "name": "Замена аккумулятора", "price": 2990, "duration": "60 минут" },
+        { "id": "cleaning", "name": "Чистка и профилактика", "price": 1290, "duration": "30 минут" }
+      ]
+    }
+  }
+}

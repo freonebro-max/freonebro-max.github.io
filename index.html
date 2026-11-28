@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="Универсальный шаблон сервисного центра: бесплатная диагностика за 15 минут, ремонт смартфонов, ноутбуков и планшетов с гарантией 1 год.">
+  <title>СЕРВИС • РЕМОНТ ТЕХНИКИ — Ремонт. В чистом виде.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=service2">
+  <link rel="preload" href="assets/macbook-air-clean.png" as="image">
+  <link rel="preload" href="assets/iphone-17-pro-clean.png" as="image">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Основная навигация">
+      <a class="brand service-brand" href="#top" aria-label="Сервис — на главную">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3a11 11 0 1 0 11 11M14 8a6 6 0 1 0 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        <span>СЕРВИС <i>•</i> РЕМОНТ ТЕХНИКИ</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Открыть меню">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#overview">Диагностика</a>
+        <a href="#features">Преимущества</a>
+        <a href="#design">Услуги и цены</a>
+      </div>
+      <button class="nav-buy" type="button" data-repair-open>Рассчитать</button>
+    </nav>
+  </header>
+
+  <div class="page-index" aria-hidden="true"><span data-page-current>01</span><small>/ 05</small></div>
+
+  <main>
+    <section class="hero" id="top" data-page-section="01">
+      <div class="hero-copy shell">
+        <p class="eyebrow reveal">Сервисный центр полного цикла</p>
+        <h1 class="reveal">Ремонт.<br><span>В чистом виде.</span></h1>
+        <p class="hero-lead reveal">Бесплатная диагностика за 15 минут<br>и оригинальные запчасти с гарантией 1 год</p>
+        <div class="hero-actions reveal">
+          <button class="button button-primary" type="button" data-repair-open>Рассчитать ремонт</button>
+          <a class="text-link" data-telegram-link href="https://t.me/example_service" target="_blank" rel="noopener noreferrer">Написать в Telegram <span aria-hidden="true">›</span></a>
+        </div>
+      </div>
+      <div class="hero-product device-scene reveal" aria-label="iPhone 17 Pro и MacBook Air">
+        <div class="device-stage" data-device-stage>
+          <div class="device-aura" aria-hidden="true"></div>
+          <div class="device-shadow device-shadow-mac" aria-hidden="true"></div>
+          <div class="device-shadow device-shadow-phone" aria-hidden="true"></div>
+          <div class="macbook-model device-flip" data-flip tabindex="0" role="button" aria-pressed="false" aria-label="MacBook Air: показать информацию о сервисе">
+            <div class="device-flip-inner">
+              <div class="device-face device-front">
+                <img src="assets/macbook-air-clean.png" alt="MacBook Air в открытом виде" width="980" height="469" fetchpriority="high" draggable="false">
+              </div>
+              <div class="device-face device-back">
+                <div class="mac-screen-ui mac-clean-ui">
+                  <div class="mac-clean-top"><div class="window-controls"><i></i><i></i><i></i></div><span>СЕРВИС</span><time>09:41</time></div>
+                  <div class="mac-clean-main">
+                    <div class="mac-service-heading">
+                      <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3a11 11 0 1 0 11 11M14 8a6 6 0 1 0 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+                      <div><strong>СЕРВИС</strong><small>РЕМОНТ ТЕХНИКИ</small></div>
+                    </div>
+                    <div class="mac-clean-rating"><strong>4,9</strong><span>★★★★★</span><b>187 отзывов</b></div>
+                    <div class="mac-clean-contacts">
+                      <div><small>АДРЕС</small><address data-contact-address>Ваш город, ул. Центральная, 1</address></div>
+                      <div><small>ТЕЛЕФОН</small><span data-contact-phone>+7 (999) 123-45-67</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="iphone-model device-flip" data-flip tabindex="0" role="button" aria-pressed="false" aria-label="iPhone 17 Pro: показать информацию о сервисе">
+            <div class="device-flip-inner">
+              <div class="device-face device-front">
+                <img src="assets/iphone-17-pro-clean.png" alt="iPhone 17 Pro, спереди и сзади" width="580" height="680" fetchpriority="high" draggable="false">
+              </div>
+              <div class="device-face device-back">
+                <div class="iphone-screen-ui">
+                  <div class="iphone-island"></div>
+                  <div class="ios-status-bar"><time>09:41</time><div><span>5G</span><span class="ios-wifi"></span><span class="ios-battery"><i></i></span></div></div>
+                  <div class="ios-app ios-clean-app">
+                    <div class="ios-app-header">
+                      <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3a11 11 0 1 0 11 11M14 8a6 6 0 1 0 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+                      <div><strong>СЕРВИС</strong><small>РЕМОНТ ТЕХНИКИ</small></div>
+                    </div>
+                    <div class="ios-clean-rating"><small>ОБЩАЯ ОЦЕНКА</small><strong>4,9</strong><span>★★★★★</span><b>187 отзывов</b></div>
+                    <div class="ios-clean-contact"><small>АДРЕС</small><address data-contact-address>Ваш город, ул. Центральная, 1</address></div>
+                    <div class="ios-clean-contact"><small>ТЕЛЕФОН</small><span data-contact-phone>+7 (999) 123-45-67</span></div>
+                  </div>
+                  <div class="ios-home-indicator"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="device-badge device-badge-diagnostic" aria-hidden="true"><span></span>Диагностика · 0 ₽</div>
+          <div class="device-badge device-badge-warranty" aria-hidden="true">Гарантия · 365 дней</div>
+        </div>
+        <div class="device-contact-panel" data-device-contact-panel aria-hidden="true" role="region" aria-label="Контакты сервиса">
+          <div class="panel-service">
+            <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3a11 11 0 1 0 11 11M14 8a6 6 0 1 0 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+            <div><strong>СЕРВИС</strong><small>РЕМОНТ ТЕХНИКИ</small></div>
+          </div>
+          <div class="panel-rating"><strong>4,9</strong><span>★★★★★</span><small>187 отзывов</small></div>
+          <div class="panel-contact"><small>АДРЕС</small><address data-contact-address>Ваш город, ул. Центральная, 1</address></div>
+          <div class="panel-contact"><small>ТЕЛЕФОН</small><span data-contact-phone>+7 (999) 123-45-67</span></div>
+        </div>
+        <p class="scene-hint" aria-hidden="true"><span>↔</span> Наведите для переворота · Двигайте для наклона</p>
+      </div>
+      <div class="hero-meta shell reveal">
+        <span>Диагностика — 0 ₽</span>
+        <span>Гарантия по договору — 365 дней</span>
+      </div>
+    </section>
+
+    <section class="immersion" id="overview" data-page-section="02">
+      <div class="immersion-glow" aria-hidden="true"></div>
+      <div class="shell immersion-content">
+        <p class="eyebrow eyebrow-blue reveal">Профессиональная диагностика</p>
+        <h2 class="reveal">Точность.<br><span>До микрона.</span></h2>
+        <p class="section-lead reveal">Не ремонтируем вслепую. Сначала выясняем, что случилось с устройством,<br>а затем вы получаете понятный план восстановления без навязанных работ.</p>
+        <div class="sound-visual reveal" aria-hidden="true">
+          <span class="sound-ring ring-one"></span>
+          <span class="sound-ring ring-two"></span>
+          <span class="sound-ring ring-three"></span>
+          <span class="sound-core">
+            <svg viewBox="0 0 48 48"><path d="M30 8a10 10 0 0 0-12 13L7 32a5 5 0 0 0 7 7l12-11a10 10 0 0 0 13-12l-7 7-7-7Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </div>
+        <div class="diagnostic-services diagnostic-guides reveal" aria-label="Как проходит диагностика">
+          <article class="diagnostic-guide">
+            <span class="diagnostic-guide-number">01</span>
+            <h3>Определяем точную причину за 15 минут</h3>
+            <p>Проверяем устройство на специализированном оборудовании и находим конкретный неисправный узел, а не меняем всё подряд.</p>
+          </article>
+          <article class="diagnostic-guide">
+            <span class="diagnostic-guide-number">02</span>
+            <h3>Фиксируем цену до начала ремонта</h3>
+            <p>Озвучиваем полную стоимость и сроки после диагностики. Приступаем к работе только после вашего согласия.</p>
+          </article>
+          <article class="diagnostic-guide">
+            <span class="diagnostic-guide-number">03</span>
+            <h3>Бережно относимся к вашим данным</h3>
+            <p>Проводим ремонт аккуратно, без лишнего вмешательства в память устройства и личные файлы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features" data-page-section="03">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Спокойствие в деталях</p>
+          <h2>Быстро. Честно.<br><span>С гарантией.</span></h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card battery-card reveal">
+            <div class="card-copy">
+              <h3>30 минут —<br>и всё работает.</h3>
+              <p>Средний срок экспресс-ремонта при вас. Популярные запчасти уже на складе.</p>
+            </div>
+            <div class="battery-visual" aria-hidden="true">
+              <div class="battery-orbit" data-counter-orbit><strong data-counter="30">0</strong><span>минут</span></div>
+              <div class="charge-badge">
+                <svg viewBox="0 0 24 24"><path d="m13 2-8 12h6l-1 8 8-12h-6Z" fill="currentColor"/></svg>
+                <span class="charge-battery-icon"><i></i></span><small>Зарядка</small>
+              </div>
+              <span class="micro-light micro-light-one"></span><span class="micro-light micro-light-two"></span>
+              <span class="micro-light micro-light-three"></span><span class="micro-light micro-light-four"></span>
+            </div>
+          </article>
+          <article class="feature-card chip-card reveal">
+            <div class="card-copy">
+              <h3>Гарантия<br>365 дней.</h3>
+              <p>По официальному договору. Фиксируем работы, запчасти и сроки — без мелкого шрифта.</p>
+            </div>
+            <div class="chip-visual circuit-visual" aria-hidden="true">
+              <svg class="circuit-board" viewBox="0 0 600 340">
+                <g class="circuit-traces">
+                  <path d="M10 65h125l70 70h100"/>
+                  <path d="M0 265h145l65-65h95"/>
+                  <path d="M590 55H455l-65 65h-85"/>
+                  <path d="M600 265H450l-60-60h-85"/>
+                  <path d="M90 0v45l90 90"/>
+                  <path d="M510 340v-55l-85-85"/>
+                  <path d="M0 165h85l45 45"/>
+                  <path d="M600 165h-85l-45 45"/>
+                </g>
+                <g class="circuit-signals">
+                  <path d="M10 65h125l70 70h100"/>
+                  <path d="M0 265h145l65-65h95"/>
+                  <path d="M590 55H455l-65 65h-85"/>
+                  <path d="M600 265H450l-60-60h-85"/>
+                  <path d="M90 0v45l90 90"/>
+                  <path d="M510 340v-55l-85-85"/>
+                  <path d="M0 165h85l45 45"/>
+                  <path d="M600 165h-85l-45 45"/>
+                </g>
+                <g class="circuit-nodes">
+                  <circle cx="10" cy="65" r="5"/><circle cx="0" cy="265" r="5"/>
+                  <circle cx="590" cy="55" r="5"/><circle cx="450" cy="265" r="5"/>
+                  <circle cx="90" cy="45" r="5"/><circle cx="510" cy="285" r="5"/>
+                  <circle cx="85" cy="165" r="5"/><circle cx="515" cy="165" r="5"/>
+                </g>
+              </svg>
+              <div class="chip warranty-chip"><span>365</span><small>ДНЕЙ ГАРАНТИИ</small></div>
+              <div class="mini-chip mini-chip-cpu"><span>CPU</span><i></i></div>
+              <div class="mini-chip mini-chip-gpu"><span>GPU</span><i></i></div>
+              <div class="mini-chip mini-chip-ram"><span>RAM</span><i></i></div>
+              <div class="mini-chip mini-chip-ssd"><span>SSD</span><i></i></div>
+            </div>
+          </article>
+          <article class="feature-card spatial-card reveal">
+            <div class="card-copy">
+              <p class="mini-label">Прозрачный процесс</p>
+              <h3>Сначала диагностика.<br>Потом точная цена.</h3>
+              <p>Показываем неисправность, согласовываем стоимость и только потом начинаем ремонт. Вы всегда знаете, за что платите.</p>
+            </div>
+            <div class="spatial-visual" aria-hidden="true">
+              <span class="spatial-circle circle-one"></span>
+              <span class="spatial-circle circle-two"></span>
+              <span class="spatial-circle circle-three"></span>
+              <span class="spatial-step spatial-step-one"><i>01</i>Диагностика</span>
+              <span class="spatial-step spatial-step-two"><i>02</i>Точная смета</span>
+              <span class="spatial-step spatial-step-three"><i>03</i>Ремонт</span>
+              <img class="process-device" src="assets/iphone-17-pro-clean.png" alt="" width="580" height="680" loading="lazy">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="design" id="design" data-page-section="04">
+      <div class="shell design-layout">
+        <div class="design-copy reveal">
+          <p class="eyebrow">Услуги и цены</p>
+          <h2>Ваша техника.<br><span>Наше решение.</span></h2>
+          <p>Выберите тип устройства — покажем популярные услуги, ориентировочную стоимость и срок ремонта.</p>
+          <div class="device-picker" role="group" aria-label="Выберите тип устройства">
+            <button class="device-option is-selected" type="button" data-device="smartphones" aria-pressed="true">Смартфоны</button>
+            <button class="device-option" type="button" data-device="laptops" aria-pressed="false">Ноутбуки</button>
+            <button class="device-option" type="button" data-device="tablets" aria-pressed="false">Планшеты</button>
+          </div>
+          <p class="color-name">Диагностика любого устройства — 0 ₽</p>
+        </div>
+        <div class="service-catalog reveal">
+          <div class="catalog-heading"><span>Популярный ремонт</span><strong data-catalog-device>Смартфоны</strong></div>
+          <div class="catalog-list" data-service-list></div>
+          <button class="catalog-calc" type="button" data-repair-open>Рассчитать другой ремонт <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" data-page-section="05">
+      <div class="shell reveal">
+        <p class="eyebrow">Начнём с бесплатной диагностики</p>
+        <h2>Вернём технику<br>к жизни.</h2>
+        <p>Бесплатная диагностика прямо сейчас.</p>
+        <div class="final-actions">
+          <a class="button button-primary" data-telegram-link href="https://t.me/example_service" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+          <a class="button button-secondary" data-whatsapp-link href="https://wa.me/79991234567" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <a class="brand service-brand" href="#top" aria-label="Сервис — наверх">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3a11 11 0 1 0 11 11M14 8a6 6 0 1 0 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        <span>СЕРВИС <i>•</i> РЕМОНТ ТЕХНИКИ</span>
+      </a>
+      <p><a data-phone-link href="tel:+79991234567" data-contact-phone>+7 (999) 123-45-67</a><br><span data-contact-hours>Ежедневно, 09:00–21:00</span> · <span data-contact-address>Ваш город, ул. Центральная, 1</span></p>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="buy-dialog repair-dialog" id="repair-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Закрыть" data-close>×</button>
+    <div class="dialog-product dialog-brand">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3a11 11 0 1 0 11 11M14 8a6 6 0 1 0 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <div><strong>СЕРВИС</strong><span>• РЕМОНТ ТЕХНИКИ</span></div>
+    </div>
+    <p class="eyebrow">Предварительный расчёт</p>
+    <h2 id="dialog-title">Рассчитать ремонт</h2>
+    <div class="repair-fields">
+      <label>Устройство
+        <select id="repair-device">
+          <option value="smartphones">Смартфоны</option>
+          <option value="laptops">Ноутбуки</option>
+          <option value="tablets">Планшеты</option>
+        </select>
+      </label>
+      <label>Услуга
+        <select id="repair-service"></select>
+      </label>
+    </div>
+    <div class="dialog-total"><span>Предварительно</span><strong data-estimate-price>от 4 990 ₽</strong></div>
+    <p class="estimate-duration" data-estimate-duration>Срок: 60 минут · Диагностика: 0 ₽</p>
+    <div class="dialog-contact-actions">
+      <a class="button button-primary dialog-confirm" data-estimate-telegram href="https://t.me/example_service" target="_blank" rel="noopener noreferrer">Расчёт в Telegram</a>
+      <a class="button button-whatsapp dialog-confirm" data-estimate-link href="https://wa.me/79991234567" target="_blank" rel="noopener noreferrer">Расчёт в WhatsApp</a>
+    </div>
+    <p class="dialog-note">Точная стоимость — после бесплатной диагностики. Работы начинаем только после вашего согласия.</p>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js?v=service2"></script>
+</body>
+</html>
